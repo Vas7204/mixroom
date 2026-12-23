@@ -55,6 +55,25 @@ export const recipes: Recipe[] = [
    checkedAt: '09.12.2026',
   },
  },
+ {
+  id: 34,
+  name: 'Грушевые драже',
+  profile: 'Фруктовый',
+  description: 'Грушевые леденцы с гранатовой кислинкой и лимонным мармеладом.',
+  ingredients: [
+   ['Chabacco Mix Грушевые леденцы', 45],
+   ['Chabacco Mix Гренадин дропс', 35],
+   ['BlackBurn Lemon Sweets', 20],
+  ],
+  color: '#D5BB70',
+  note: 'Рецепт Артёма Максимчука, амбассадора Chabacco в Красноярске.',
+  source: {
+   author: 'Артём Максимчук · Chabacco',
+   title: 'Микс с новинкой',
+   url: 'https://t.me/chabacco_official/953',
+   checkedAt: '23.12.2026',
+  },
+ },
 ];
 export function chooseRecipe(profile: Profile, previousId?: Recipe['id'], random = Math.random): Recipe {
  const pool = recipes.filter(r => (profile === 'Все' || r.profile === profile) && r.id !== previousId);
