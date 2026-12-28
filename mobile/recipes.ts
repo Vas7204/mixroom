@@ -74,6 +74,25 @@ export const recipes: Recipe[] = [
    checkedAt: '23.12.2026',
   },
  },
+ {
+  id: 35,
+  name: 'Арбузный сидр со смородиной',
+  profile: 'Фруктовый',
+  description: 'Арбузная жвачка с яблочным сидром и чёрной смородиной.',
+  ingredients: [
+   ['Chabacco Mix Арбузная жвачка', 40],
+   ['Chabacco Бельгийский сидр', 30],
+   ['Chabacco Черная смородина', 30],
+  ],
+  color: '#B96F87',
+  note: 'Рецепт Артёма, бренд-амбассадора Chabacco.',
+  source: {
+   author: 'Артём · Chabacco',
+   title: 'Амбассадор удовольствия',
+   url: 'https://t.me/chabacco_official/852',
+   checkedAt: '28.12.2026',
+  },
+ },
 ];
 export function chooseRecipe(profile: Profile, previousId?: Recipe['id'], random = Math.random): Recipe {
  const pool = recipes.filter(r => (profile === 'Все' || r.profile === profile) && r.id !== previousId);
